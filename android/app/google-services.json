@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "59054575539",
+    "firebase_url": "https://soundcloud-lite-e0d2c-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "soundcloud-lite-e0d2c",
+    "storage_bucket": "soundcloud-lite-e0d2c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:59054575539:android:24d9f46b857242b37c85c6",
+        "android_client_info": {
+          "package_name": "com.example.soundcloud_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvbujZBbYsN5rMnWmi-NtNxuMIdIil6z8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
