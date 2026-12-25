@@ -1,17 +1,19 @@
-# soundcloud_app
+# SoundCloud Lite
+Project UAS Aplikasi Mobile 2: pemutar musik sederhana dengan rujukan SoundCloud.
 
-A new Flutter project.
+## Fitur
+- Login Email/Password dan Google (Firebase Authentication)
+- Tambah, edit, dan hapus lagu (Realtime Database)
+- Putar, jeda, next, previous, dan seek bar
+- Lagu favorit
+- Foto profil
 
-## Getting Started
+## Teknologi
+Flutter, Firebase, just_audio, provider
 
-This project is a starting point for a Flutter application.
+## Cara Menjalankan
+flutter pub get
+flutter run
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Kredit Musik
+Music by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
